@@ -16,16 +16,15 @@ def explore(
         if new_number not in reached_numbers:
             new_numbers.add(new_number)
 
-    unexplored_numbers = new_numbers
     reached_numbers |= new_numbers
 
-    return unexplored_numbers
+    return new_numbers
 
 
 def solve_a(input_string: str):
     buttons = parse_input(input_string)
 
-    reached_numbers = {0}
+    reached_numbers: set[int] = set()
     unexplored_numbers = {0}
 
     for _ in range(3):
@@ -37,7 +36,7 @@ def solve_a(input_string: str):
 def solve_b(input_string: str):
     buttons = parse_input(input_string)
 
-    reached_numbers = {0}
+    reached_numbers: set[int] = set()
     unexplored_numbers = {0}
 
     while unexplored_numbers:
