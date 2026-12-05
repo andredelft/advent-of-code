@@ -21,6 +21,17 @@ def get_nth_digit(number: int, n: int, with_leading_zeros=True):
     return int(number_str[number_size - (n + 1)])
 
 
+def get_highest_power(n: int, a: int):
+    """Returns highest power i such that `a**i < n`"""
+    i = 1
+
+    while True:
+        if a**i > n:
+            return i - 1
+
+        i += 1
+
+
 def solve_quadratic(a: Number, b: Number, c: Number) -> list[float]:
     """Solve the quadratic equation `ax ** 2 + bx + c == 0` with `a != 0`"""
 

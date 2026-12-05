@@ -1,8 +1,7 @@
-from lib.math import get_nth_digit, sieve
+from lib.math import get_nth_digit, sieve, get_highest_power
 import pytest
 
-
-test_cases = [
+test_cases_nth_digit = [
     (100, 2, 1),
     (25, 0, 5),
     (14001, 1, 0),
@@ -10,9 +9,17 @@ test_cases = [
 ]
 
 
-@pytest.mark.parametrize("number, n, expected", test_cases)
+@pytest.mark.parametrize("number, n, expected", test_cases_nth_digit)
 def test_get_nth_digit(number, n, expected):
     assert get_nth_digit(number, n) == expected
+
+
+test_cases_highest_power = [(8, 2, 3), (20, 3, 2), (1, 23, 0)]
+
+
+@pytest.mark.parametrize("n, a, expected_power", test_cases_highest_power)
+def test_get_highest_power(n, a, expected_power):
+    assert get_highest_power(n, a) == expected_power
 
 
 test_cases_sieve = [
