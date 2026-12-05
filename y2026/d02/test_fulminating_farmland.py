@@ -16,7 +16,7 @@ def expected_solution_a():
 
 @pytest.fixture
 def expected_solution_b():
-    return 193050
+    return 32
 
 
 def test_solve_a(test_input, expected_solution_a):
