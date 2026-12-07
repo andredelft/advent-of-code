@@ -18,17 +18,8 @@ def test_input():
 
 @pytest.fixture
 def expected_solution_a():
-    return None
-
-
-@pytest.fixture
-def expected_solution_b():
-    return None
+    return 6
 
 
 def test_solve_a(test_input, expected_solution_a):
     assert solve_a(test_input) == expected_solution_a
-
-
-def test_solve_b(test_input, expected_solution_b):
-    assert solve_b(test_input) == expected_solution_b
